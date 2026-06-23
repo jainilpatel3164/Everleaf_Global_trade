@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+  }
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Sora', sans-serif;
+  }
+  body {
+    background-color: #F7F5F1;
+    color: #1A2433;
+  }
+  :focus-visible {
+    outline: 2px solid #D4A24E;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed;
+    background-color: #0F2942;
+    color: #ffffff;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background-color: #163A5C;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed;
+    background-color: #D4A24E;
+    color: #0A1F33;
+  }
+  .btn-gold:hover:not(:disabled) {
+    background-color: #E0B968;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold transition;
+    border: 1px solid rgba(15, 41, 66, 0.2);
+    color: #0F2942;
+    background-color: transparent;
+  }
+  .btn-outline:hover {
+    background-color: rgba(15, 41, 66, 0.05);
+  }
+
+  .input {
+    @apply w-full rounded-md px-3 py-2.5 text-sm outline-none transition;
+    border: 1px solid rgba(15, 41, 66, 0.15);
+    background-color: #ffffff;
+    color: #1A2433;
+  }
+  .input::placeholder {
+    color: rgba(26, 36, 51, 0.4);
+  }
+  .input:focus {
+    border-color: #D4A24E;
+    box-shadow: 0 0 0 1px #D4A24E;
+  }
+
+  .label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide;
+    color: rgba(27, 73, 101, 0.7);
+  }
+
+  .card {
+    @apply rounded-xl bg-white;
+    border: 1px solid rgba(15, 41, 66, 0.08);
+    box-shadow: 0 1px 2px rgba(15,41,66,0.06), 0 4px 16px rgba(15,41,66,0.06);
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+}
