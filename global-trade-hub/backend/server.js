@@ -43,6 +43,13 @@ app.use('/api/admin', adminRoutes);
 app.use('/api/analytics', analyticsRoutes);
 app.use('/api/tools', toolsRoutes);
 
+app.get('/', (req, res) => {
+  res.json({
+    success: true,
+    message: 'Global Trade Hub API is running'
+  });
+});
+
 // 404 handler
 app.use((req, res) => {
   res.status(404).json({ message: 'Route not found' });
