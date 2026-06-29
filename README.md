@@ -1,4 +1,4 @@
-# 🌐 Global Trade Hub — Import-Export Portal
+# 🌐Everleaf Global Trade — Import-Export Portal
 
 A full-stack B2B trade platform connecting Indian exporters with global importers.
 Built with **React + Vite + Tailwind CSS** (frontend) and **Node.js + Express + MongoDB** (backend).
