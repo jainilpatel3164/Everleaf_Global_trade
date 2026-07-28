@@ -109,14 +109,11 @@ global-trade-hub/
 | **Role-based auth** | JWT + bcrypt; Exporter / Importer / Admin roles |
 | **Company registration** | GST/IEC numbers, export countries, admin verification |
 | **Product catalog** | Full-text search, category/price filters, pagination |
-| **RFQ workflow** | Importer submits → Exporter quotes → Importer accepts/declines |
 | **Messaging** | Thread-based chat between importers and exporters |
 | **Document management** | Upload invoices, packing lists, certificates |
 | **Admin panel** | Verify companies, approve products, activate/deactivate users |
-| **Trade analytics** | Per-role dashboards with Recharts bar charts |
-| **AI Description Generator** | Rule-based, works offline, no API key required |
 | **Currency Converter** | USD, EUR, INR, AED, GBP, CNY |
-| **Shipping Estimator** | Sea / Air / Courier by destination zone and weight |
+
 
 ---
 
